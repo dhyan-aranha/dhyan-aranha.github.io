@@ -1,12 +1,16 @@
 
 
 
-## Programming Projects
+## Computer Science
+
+[SorryDB: Can AI Provers Complete Real-World Lean Theorems?](https://iclr.cc/virtual/2026/10012640) ICLR. (Joint with Austin Letson, Leopoldo Sarra, Auguste Poiroux, Oliver Dressler, Paul Lezeau, Frederick Pu, Aaron Hill, Miguel Corredera Hidalgo, Julian Berman, George Tsoukalas, Lenny Taelman)
 
 [Monsky's Theorem](https://github.com/dhyan-aranha/Monsky) (Joint with Pjotr Buys, Malvin Gattinger, Giacomo Grevink, Jan Hendriks, Thomas Koopman, Dion Leijnse, Thijs Maessen, Maris Ozols, Jonas van der Schaaf, Lenny Taelman )
 
 
-## Algebraic Geometry Research
+
+
+## Algebraic Geometry
 
 [The Chow Weight Structure for Geometric Motives of Quotient Stacks](https://arxiv.org/abs/2306.10557) (Joint with Chirantan Chowdury)
 
