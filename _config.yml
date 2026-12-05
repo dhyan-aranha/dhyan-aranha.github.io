@@ -1,7 +1,7 @@
 theme: jekyll-theme-minimal
 title: Dhyan Aranha 
 description: Post-doc at Université Côte d'Azur
-logo: /assets/img/your-photo.jpg
+logo: /website-photo.jpg
 
 url: "https://dhyan-aranha.github.io" # the base hostname & protocol for your site
 plugins:
