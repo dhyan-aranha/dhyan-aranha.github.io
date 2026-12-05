@@ -1,7 +1,7 @@
 
 
 
-## Computer Science
+## Machine Learning & Formalization
 
 [Insertable Tensor Representations for Trees in PyTorch](https://arxiv.org/abs/2612.05561), *ArXiv preprint*. (Joint with Jérémie Marques, Carlos Simpson)
 
