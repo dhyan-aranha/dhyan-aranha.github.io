@@ -2,7 +2,7 @@ theme: jekyll-theme-minimal
 title: Dhyan Aranha 
 description: Post-doc at Université Côte d'Azur
 
-url: "http://dhyan-aranha.github.io" # the base hostname & protocol for your site
+url: "https://dhyan-aranha.github.io" # the base hostname & protocol for your site
 plugins:
   - jekyll-sitemap
 
